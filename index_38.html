@@ -1,0 +1,657 @@
+
+
+
+
+
+
+
+<!DOCTYPE html>
+<html lang="zh-Hant-TW">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>THE ONE AI 週報｜給中小學校長的 AI 治理週報</title>
+<meta name="description" content="每週一期，替中小學校長整理 AI 新聞，依數位化、數位優化、數位轉型三個層次轉譯成學校治理的思考，並附校長親筆反思。臺中市西屯國小偉峰校長主編。">
+<meta name="author" content="偉峰校長（臺中市西屯國小）">
+<link rel="canonical" href="https://awspeng-png.github.io/the-one-ai/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="THE ONE AI 週報">
+<meta property="og:locale" content="zh_TW">
+<meta property="og:title" content="THE ONE AI 週報｜給中小學校長的 AI 治理週報">
+<meta property="og:description" content="每週一期，替中小學校長整理 AI 新聞，依數位化、數位優化、數位轉型三個層次轉譯成學校治理的思考，並附校長親筆反思。臺中市西屯國小偉峰校長主編。">
+<meta property="og:url" content="https://awspeng-png.github.io/the-one-ai/">
+<meta property="og:image" content="https://awspeng-png.github.io/the-one-ai/og-cover.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@400;700&family=Noto+Sans+TC:wght@400;500;700&display=swap" rel="stylesheet">
+<style>
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  font-family: 'Noto Sans TC', 'PingFang TC', 'Microsoft JhengHei', sans-serif;
+  background: #E8E6DD;
+  color: #2C2C2A;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+header {
+  background: #FAFAF7;
+  border-bottom: 3px solid #A32D2D;
+  padding: 40px 24px 32px;
+  text-align: center;
+}
+
+.brand {
+  font-family: 'Noto Serif TC', serif;
+  color: #A32D2D;
+  font-size: clamp(28px, 5vw, 44px);
+  font-weight: 700;
+  letter-spacing: 3px;
+  line-height: 1.2;
+}
+
+.brand-sub {
+  font-size: 14px;
+  color: #5F5E5A;
+  letter-spacing: 2px;
+  margin-top: 8px;
+}
+
+.tagline {
+  margin-top: 20px;
+  font-size: 15px;
+  color: #444441;
+  max-width: 520px;
+  margin-left: auto;
+  margin-right: auto;
+  line-height: 1.75;
+}
+
+.update-badge {
+  display: inline-block;
+  margin-top: 16px;
+  background: #EAF3DE;
+  color: #27500A;
+  font-size: 12px;
+  font-weight: 700;
+  padding: 4px 14px;
+  border-radius: 20px;
+  letter-spacing: 0.5px;
+}
+
+main {
+  max-width: 780px;
+  margin: 0 auto;
+  padding: 40px 20px 60px;
+}
+
+.section-title {
+  font-size: 12px;
+  font-weight: 700;
+  color: #888780;
+  letter-spacing: 2px;
+  margin-bottom: 20px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #D3D1C7;
+}
+
+/* ── Hero Card（最新一期）── */
+.hero-card {
+  background: #FAFAF7;
+  border: 1px solid #D3D1C7;
+  border-left: 5px solid #A32D2D;
+  padding: 28px 32px;
+  margin-bottom: 32px;
+  text-decoration: none;
+  display: block;
+  transition: box-shadow 0.15s;
+}
+.hero-card:hover { box-shadow: 0 4px 20px rgba(163,45,45,0.12); }
+
+.hero-badge {
+  font-size: 11px;
+  font-weight: 700;
+  color: #A32D2D;
+  letter-spacing: 1px;
+  margin-bottom: 10px;
+}
+
+.hero-title {
+  font-family: 'Noto Serif TC', serif;
+  font-size: clamp(18px, 3vw, 24px);
+  font-weight: 700;
+  color: #2C2C2A;
+  line-height: 1.55;
+  margin-bottom: 10px;
+}
+
+.hero-lede {
+  font-size: 13.5px;
+  color: #5F5E5A;
+  line-height: 1.7;
+  margin-bottom: 16px;
+}
+
+.hero-meta {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  flex-wrap: wrap;
+}
+
+.hero-date { font-size: 12px; color: #888780; }
+
+.read-btn {
+  font-size: 13px;
+  font-weight: 700;
+  color: #A32D2D;
+  letter-spacing: 0.5px;
+}
+.read-btn::after { content: ' →'; }
+
+/* ── Issues Grid（過往期數）── */
+.issues-grid { display: grid; gap: 14px; }
+
+.issue-card {
+  background: #FAFAF7;
+  border: 1px solid #D3D1C7;
+  padding: 18px 22px;
+  display: flex;
+  align-items: flex-start;
+  gap: 18px;
+  text-decoration: none;
+  transition: border-color 0.15s, background 0.15s;
+}
+.issue-card:hover { border-color: #A32D2D; background: #FFF8F8; }
+.issue-card.unavailable { opacity: 0.5; cursor: default; pointer-events: none; }
+
+.issue-num {
+  min-width: 44px;
+  text-align: center;
+  padding: 6px 0;
+  background: #F1EFE8;
+  border-radius: 4px;
+}
+.issue-num .ed { font-size: 9.5px; font-weight: 700; color: #888780; letter-spacing: 1px; display: block; }
+.issue-num .num { font-size: 20px; font-weight: 700; color: #A32D2D; line-height: 1.2; }
+
+.issue-info { flex: 1; min-width: 0; }
+.issue-date { font-size: 11px; color: #888780; margin-bottom: 4px; }
+.issue-title { font-size: 14.5px; font-weight: 700; color: #2C2C2A; line-height: 1.5; }
+.issue-type { margin-top: 6px; display: flex; gap: 6px; flex-wrap: wrap; }
+
+.tag { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 3px; letter-spacing: 0.3px; }
+.tag-mon { background: #EEEDFE; color: #3C3489; }
+.tag-thu { background: #E6F1FB; color: #0C447C; }
+.tag-soon { background: #F1EFE8; color: #888780; }
+.tag-track { background: #F7E9E6; color: #A32D2D; }
+.tag-temp { background: #FCEBD2; color: #A8611A; }
+.tag-table { background: #EAF3DE; color: #27500A; }
+.tag-feature { background: #F7E9E6; color: #A32D2D; }
+.issue-type .tag + .tag { margin-left: 4px; }
+
+/* ── About Box ── */
+.about-box {
+  margin-top: 44px;
+  background: #FAFAF7;
+  border: 1px solid #D3D1C7;
+  padding: 24px 28px;
+}
+.about-box h2 {
+  font-size: 12px;
+  font-weight: 700;
+  color: #888780;
+  letter-spacing: 2px;
+  margin-bottom: 14px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid #D3D1C7;
+}
+.about-box p { font-size: 13.5px; color: #444441; line-height: 1.85; margin-bottom: 10px; }
+.about-box p:last-child { margin-bottom: 0; }
+.about-box strong { color: #2C2C2A; }
+
+footer {
+  text-align: center;
+  padding: 28px 20px;
+  font-size: 11px;
+  color: #888780;
+  letter-spacing: 0.5px;
+  border-top: 1px solid #D3D1C7;
+  background: #FAFAF7;
+}
+</style>
+<!-- Google Analytics -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-24YKBEJBQ8"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-24YKBEJBQ8');
+</script>
+</head>
+<body>
+
+<header>
+  <div class="brand">THE ONE AI 週報</div>
+  <div class="brand-sub">AI 驅動轉型治理核心資訊</div>
+  <p class="tagline">
+    給 1,000+ 位中小學校長的 AI 新聞週報。<br>
+    延續「不只追工具、更要看見治理」的精神，<br>
+    用數位化、數位優化、數位轉型三階段框架，引導校長思考 AI 時代的學校經營。
+  </p>
+  <span class="update-badge">每週四 08:00 前更新</span>
+</header>
+
+<main>
+
+  <p class="section-title">最新一期</p>
+
+  <a class="hero-card" href="ed-42.html">
+    <div class="hero-badge">ed.42 ・ 2026 / 12 / 24（週四）</div>
+    <div class="hero-title">高科技的發展，需要低科技的童年</div>
+    <div class="hero-lede">四則新聞、一則追蹤、一份反思——Meta 讓大家的 AI 助理互相連線，先替你談；美國大型研究：給老師用的 AI，學區成績小幅上升；兒童發展專家提醒小心 AI 玩具；美國 219 個最大學區，44% 還沒有正式的 AI 政策；追了三個多月的紐約，Google 最後讓步了。</div>
+    <div class="hero-meta">
+      <span class="hero-date">Muse 互相連線 / 教師端 AI 研究 / AI 玩具 / 美國學校 AI 規定 / 紐約暫停 AI 最終回</span>
+      <span class="read-btn">閱讀全期</span>
+    </div>
+  </a>
+
+  <p class="section-title">過往期數</p>
+
+  <div class="issues-grid">
+
+    <a class="issue-card" href="ed-41.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">41</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 12 / 17（週四）</div>
+        <div class="issue-title">AI 代理人，代理的是事，不是人</div>
+        <div class="issue-type"><span class="tag tag-temp">新聞溫度計</span><span class="tag tag-table">一表看懂</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-40.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">40</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 12 / 10（週四）</div>
+        <div class="issue-title">AI 關得掉，孩子關得住嗎？</div>
+        <div class="issue-type"><span class="tag tag-temp">新聞溫度計</span><span class="tag tag-table">一表看懂</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-39.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">39</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 12 / 03（週四）</div>
+        <div class="issue-title">禁止的背後，其實是擔心</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span><span class="tag tag-track">新聞追蹤</span><span class="tag tag-temp">新聞溫度計</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-38.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">38</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 11 / 26（週四）</div>
+        <div class="issue-title">你讀的 AI 新聞，有幾度？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span><span class="tag tag-track">新聞追蹤</span><span class="tag tag-temp">新聞溫度計</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-37.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">37</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 11 / 19（週四）</div>
+        <div class="issue-title">衝撞，應該發生在什麼時候？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span><span class="tag tag-track">新聞追蹤</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-36.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">36</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 11 / 13（週五）</div>
+        <div class="issue-title">人不可取代——是哪一部份不可取代？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-35.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">35</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 11 / 05（週四）</div>
+        <div class="issue-title">人在迴圈中，但你站在迴圈的哪裡？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-34.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">34</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 10 / 29（週四）</div>
+        <div class="issue-title">AI 讓你更快完成了工作，但你完成的工作是什麼？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-33.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">33</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 10 / 22（週四）</div>
+        <div class="issue-title">AI 幫你做出來了，你也跟著學會了嗎？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-32.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">32</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 10 / 15（週四）</div>
+        <div class="issue-title">下次問 AI 之前，先問你自己怎麼想？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-31.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">31</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 10 / 08（週四）</div>
+        <div class="issue-title">成果報告交給 AI 寫得出來，那它原本要解決的是什麼問題？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-30.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">30</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 10 / 01（週四）</div>
+        <div class="issue-title">「不是禁止，而是順序」——你的學校，排好人與 AI 的先後了嗎？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-29.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">29</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 09 / 24（週四）</div>
+        <div class="issue-title">當 AI 替你做完一切，你的同仁還知道為何而做嗎？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-28.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">28</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 09 / 17（週四）</div>
+        <div class="issue-title">你比較了解 AI，還是 AI 比較了解你？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-27.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">27</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 09 / 10（週四）</div>
+        <div class="issue-title">AI 幫得再多，思考的過程不該被省略</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-26.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">26</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 09 / 03（週四）</div>
+        <div class="issue-title">AI 幫你省下的時間，有多少花在檢查它？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-25.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">25</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 08 / 27（週四）</div>
+        <div class="issue-title">AI 讓你的學校變快了，然後呢？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-24.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">24</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 08 / 20（週四）</div>
+        <div class="issue-title">你的學校想要 AI 轉型，還是真轉型？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-23.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">23</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 08 / 13（週四）</div>
+        <div class="issue-title">跟AI講話的習慣，你是不是也用在人身上了？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-22.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">22</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 08 / 06（週四）</div>
+        <div class="issue-title">AI 越來越聰明，但你先看它的能力，還是它的良善？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-21.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">21</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 07 / 30（週四）</div>
+        <div class="issue-title">AI 能不能做，不是問題；AI 該不該做，才是關鍵</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-20.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">20</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 07 / 23（週四）</div>
+        <div class="issue-title">AI 能為你增進效率，但能為你訂方向嗎？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-19.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">19</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 07 / 16（週四）</div>
+        <div class="issue-title">AI 省下的時間，你的學校拿去做更多事，還是帶更多人？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-18.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">18</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 07 / 02（週四）</div>
+        <div class="issue-title">AI 最先衝擊的是中層，不是基層——你學校的主任組長，要靠什麼重新定義價值？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-17.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">17</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 29（週一）</div>
+        <div class="issue-title">你感受到的，算不算真的？</div>
+        <div class="issue-type"><span class="tag tag-mon">週一版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-16.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">16</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 25（週四）</div>
+        <div class="issue-title">AI 提升了學校效率，你會更快抵達目標，還是抵達你沒想過的地方？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-15.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">15</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 22（週一）</div>
+        <div class="issue-title">AI 代理越來越普及，你的學校準備好「思、用、查、修」了嗎？</div>
+        <div class="issue-type"><span class="tag tag-mon">週一版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-14.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">14</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 18（週四）</div>
+        <div class="issue-title">AI 工具越來越多、越來越強，但你學校裡最難改變的，是不是人？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-13.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">13</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 15（週一）</div>
+        <div class="issue-title">到底是你在判斷，還是 AI 讓你以為是你在判斷？</div>
+        <div class="issue-type"><span class="tag tag-mon">週一版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-12.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">12</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 11（週四）</div>
+        <div class="issue-title">AI 時代最缺的不是工具，是願意改變的人？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-11.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">11</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 08（週一）</div>
+        <div class="issue-title">當機器人已超越人類，我們該學會拿韁繩了嗎？</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-10.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">10</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 05（週四）</div>
+        <div class="issue-title">你在用什麼指標衡量 AI，就在塑造什麼樣的學校？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-09.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">09</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 06 / 02（週一）</div>
+        <div class="issue-title">AI 說它不確定——這才是我們該信任它的時候</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-08.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">08</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 28（週四）</div>
+        <div class="issue-title">AI 在幫忙，還是在掌控？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-07.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">07</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 25（週一）</div>
+        <div class="issue-title">你的學生每天在用 AI，還是在被 AI 用？</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-06.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">06</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 21（週四）</div>
+        <div class="issue-title">AI 幫你看清事實，誰幫孩子找到意義？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-05.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">05</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 18（週一）</div>
+        <div class="issue-title">AI 24 小時盯著孩子讀書——你的學校要推、要擋、還是要學？</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-04.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">04</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 14（週四）</div>
+        <div class="issue-title">AI 能幫學校突破什麼，又該守住什麼？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-03.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">03</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 11（週一）</div>
+        <div class="issue-title">當「AI 使用率」變成國家排名，你的學校有多少人正在用 AI？</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-02.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">02</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 07（週四）</div>
+        <div class="issue-title">AI 重塑各行各業，學校在準備什麼樣的人？</div>
+        <div class="issue-type"><span class="tag tag-thu">觀察反思版</span></div>
+      </div>
+    </a>
+
+    <a class="issue-card" href="ed-01.html">
+      <div class="issue-num"><span class="ed">ed.</span><span class="num">01</span></div>
+      <div class="issue-info">
+        <div class="issue-date">2026 / 05 / 04（週一）</div>
+        <div class="issue-title">AI 越做越多，人的位置要放在哪？</div>
+        <div class="issue-type"><span class="tag tag-mon">主管提問版</span></div>
+      </div>
+    </a>
+
+  </div>
+
+  <div class="about-box">
+    <h2>關於這份週報</h2>
+    <p>
+      <strong>THE ONE AI 週報</strong>延續李惠銘校長建立的「數位治理三階段框架」，由台中市西屯國小彭偉峰校長接棒主編——
+      數位化（工具技術更迭）、數位優化（流程組織再造）、數位轉型（文化價值提升），
+      每週精選 5 則 AI 新聞，附上校長親筆反思，寄送給 1,000+ 位中小學校長。
+    </p>
+    <p>
+      這份週報的信念是：<strong>「人的判斷與在乎，是 AI 時代最稀缺的價值。」</strong>
+    </p>
+  </div>
+
+</main>
+
+<footer>
+  THE ONE AI 週報 &nbsp;｜&nbsp; 每週四 08:00 前更新
+  <div style="margin-top:8px;font-size:10px;color:#888780;letter-spacing:0.3px;">本週報摘要均附原始來源；選材架構、治理觀點與編輯反思均受著作權保護，轉傳請註明「THE ONE AI 週報」出處。</div>
+</footer>
+
+</body>
+</html>
